@@ -11,6 +11,7 @@ dotnet build .\src\LanClipboard\LanClipboard.csproj
 dotnet run --project .\src\LanClipboard\LanClipboard.csproj
 ```
 
+**启动文件为: src\LanClipboard\bin\Release\net8.0-windows\LanClipboard.exe**
 启动后不会出现浏览器或主窗口。请从 Windows 通知区域的托盘图标操作：
 
 1. 接收端选择“生成配对码”。
@@ -20,7 +21,7 @@ dotnet run --project .\src\LanClipboard\LanClipboard.csproj
 
 发送图片有两种方式：复制图片或截图后使用“发送当前剪贴板”；也可以右键托盘图标选择“选择图片发送…”，直接选择 PNG/JPEG 文件。程序会验证图片并统一转为 PNG，转换后的大小不得超过 20 MB。
 
-首次监听局域网端口时，Windows 防火墙可能请求专用网络访问许可。不要允许公用网络访问。
+**首次监听局域网端口时，Windows 防火墙可能请求专用网络访问许可。不要允许公用网络访问。**
 
 ## 当前实现范围
 
@@ -31,7 +32,6 @@ dotnet run --project .\src\LanClipboard\LanClipboard.csproj
 - 文本和 PNG 图片收发、大小限制、频率限制和 24 小时进程内幂等
 - 全局快捷键、剪贴板写入、系统托盘通知、暂停接收与撤销全部配对
 
-详细产品边界见 `LAN-Clipboard-dev-plan.md`，固定 API 见 `LAN-Clipboard-dev-contract.md`。
 
 ## 本机双实例模拟
 
