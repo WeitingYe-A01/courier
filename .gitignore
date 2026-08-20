@@ -1,0 +1,26 @@
+# Private planning and contract documents
+/LAN-Clipboard-dev-plan.md
+/LAN-Clipboard-dev-contract.md
+
+# Local SDK and bootstrap script
+/.tools/
+/dotnet-install.ps1
+
+# Third-party runtime installers (attach to GitHub Releases, not Git history)
+/aspnetcore-runtime-*-win-x64.exe
+/windowsdesktop-runtime-*-win-x64.exe
+
+# .NET build output
+**/bin/
+**/obj/
+
+# IDE and user-specific files
+/.vs/
+/.vscode/
+*.user
+*.suo
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.pdb
